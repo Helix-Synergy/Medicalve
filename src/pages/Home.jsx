@@ -5,7 +5,7 @@ import FlipClock from "../components/ui/FlipClock";
 import { home_section } from "../content/home";
 
 const Home = () => {
-  const targetDate = "2026-01-01T00:00:00";
+  const targetDate = "2027-05-24T09:00:00";
   return (
     <>
     
