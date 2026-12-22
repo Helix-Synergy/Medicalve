@@ -8,7 +8,7 @@ const faqData = [
   },
   {
     question: "When and where will the Mediclave 2027 take place?",
-    answer: "The conference will be held in Vienna, Austria from May 24–25, 2027.",
+    answer: "The conference will be held on May 24–25, 2027, in Vienna, Austria",
   },
   {
     question: "What are the highlights of Mediclave 2027?",
